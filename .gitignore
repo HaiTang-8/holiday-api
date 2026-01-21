@@ -1,0 +1,20 @@
+# IDE
+.idea/
+
+# Binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+holiday-api
+
+# Test binary
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# OS
+.DS_Store
