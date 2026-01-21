@@ -15,7 +15,8 @@ func HolidayHandler(c *gin.Context) {
 		return
 	}
 
-	result, err := service.IsHoliday(date)
+	schedule := c.Query("schedule")
+	result, err := service.IsHolidayWithSchedule(date, schedule)
 	if err != nil {
 		c.String(http.StatusBadRequest, err.Error())
 		return
